@@ -1,0 +1,4 @@
+{
+    "command": "dotnet restore",
+    "working_directory": "/home/kavia/workspace/code-generation/support-ticket-management-system-159634-159643/ticketing_backend"
+}
